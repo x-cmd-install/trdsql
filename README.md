@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 1 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-02 | 0 | 4 | 0 | 0 | 0 | 4 |
-| 90d | 2026-09-02 | 0 | 4 | 0 | 0 | 0 | 4 |
-| last180d | 2026-06-04 | 0 | 9 | 0 | 1 | 0 | 9 |
-| 360d | 2025-12-06 | 4 | 31 | 0 | 2 | 0 | 29 |
-| last720d | 2024-12-11 | 4 | 47 | 0 | 2 | 0 | 78 |
+| 30d | 2026-11-02 | 0 | 1 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-03 | 0 | 4 | 0 | 0 | 0 | 4 |
+| 90d | 2026-09-03 | 0 | 4 | 0 | 0 | 0 | 4 |
+| last180d | 2026-06-05 | 0 | 9 | 0 | 1 | 0 | 9 |
+| 360d | 2025-12-07 | 4 | 31 | 0 | 2 | 0 | 29 |
+| last720d | 2024-12-12 | 4 | 46 | 0 | 2 | 0 | 78 |
 
 ## Release assets
 
@@ -84,15 +84,6 @@ Lowest-scoring checks:
 | [trdsql_v1.2.3_windows_386.zip](https://github.com/noborus/trdsql/releases/download/v1.2.3/trdsql_v1.2.3_windows_386.zip) | 8.0 MiB | `native/win/x64` |
 | [trdsql_v1.2.3_windows_amd64.zip](https://github.com/noborus/trdsql/releases/download/v1.2.3/trdsql_v1.2.3_windows_amd64.zip) | 8.0 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **12** distros on [repology.org](https://repology.org/project/trdsql). **7** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.2.3` | ✅ latest |
-| Nix unstable | `1.2.3` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for trdsql lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `trdsql` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -102,4 +93,4 @@ Install metadata for trdsql lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T15:38:15Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:13:50Z._
