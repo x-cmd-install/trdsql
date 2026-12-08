@@ -14,11 +14,11 @@ x install trdsql
 
 ## Code insight
 
-Total: **12,548** lines of code across **85** files in the top 5 languages.
+Total: **12,674** lines of code across **87** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 12,286 | 540 | 752 | 75 |
+| Go | 12,412 | 556 | 765 | 77 |
 | Makefile | 93 | 6 | 19 | 1 |
 | Json | 70 | 0 | 0 | 7 |
 | Zsh | 64 | 1 | 5 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.2.3` (2026-05-29)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-08
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 2,174 · **Forks**: 85 · **Open issues**: 50 · **Contributors**: 13
+- **Stars**: 2,174 · **Forks**: 85 · **Open issues**: 50 · **Contributors**: 14
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 284 · **Open PRs**: 1 · **Closed issues**: 39 · **Open issues**: 11 · **Commits**: 919
+- **Releases**: 45 · **Merged PRs**: 286 · **Open PRs**: 0 · **Closed issues**: 40 · **Open issues**: 10 · **Commits**: 925
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 2 | 1 | 0 | 0 | 1 |
-| last60d | 2026-10-07 | 0 | 5 | 1 | 0 | 0 | 4 |
-| 90d | 2026-09-07 | 0 | 5 | 1 | 0 | 0 | 5 |
-| last180d | 2026-06-09 | 0 | 10 | 1 | 1 | 0 | 10 |
-| 360d | 2025-12-11 | 4 | 29 | 1 | 2 | 0 | 30 |
-| last720d | 2024-12-16 | 4 | 47 | 1 | 2 | 0 | 78 |
+| 30d | 2026-11-08 | 0 | 3 | 0 | 0 | 0 | 5 |
+| last60d | 2026-10-09 | 0 | 7 | 0 | 0 | 0 | 8 |
+| 90d | 2026-09-09 | 0 | 7 | 0 | 0 | 0 | 9 |
+| last180d | 2026-06-11 | 0 | 12 | 0 | 1 | 0 | 14 |
+| 360d | 2025-12-13 | 4 | 31 | 0 | 2 | 0 | 34 |
+| last720d | 2024-12-18 | 4 | 49 | 0 | 2 | 0 | 84 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for trdsql lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:01:12Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T10:41:19Z._
