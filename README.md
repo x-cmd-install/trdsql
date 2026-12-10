@@ -14,11 +14,11 @@ x install trdsql
 
 ## Code insight
 
-Total: **12,674** lines of code across **87** files in the top 5 languages.
+Total: **12,677** lines of code across **87** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 12,412 | 556 | 765 | 77 |
+| Go | 12,415 | 556 | 765 | 77 |
 | Makefile | 93 | 6 | 19 | 1 |
 | Json | 70 | 0 | 0 | 7 |
 | Zsh | 64 | 1 | 5 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.2.3` (2026-05-29)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-09
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 2,174 · **Forks**: 85 · **Open issues**: 50 · **Contributors**: 14
+- **Stars**: 2,174 · **Forks**: 86 · **Open issues**: 50 · **Contributors**: 15
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 286 · **Open PRs**: 0 · **Closed issues**: 40 · **Open issues**: 10 · **Commits**: 925
+- **Releases**: 45 · **Merged PRs**: 287 · **Open PRs**: 0 · **Closed issues**: 40 · **Open issues**: 10 · **Commits**: 927
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 3 | 0 | 0 | 0 | 5 |
-| last60d | 2026-10-10 | 0 | 7 | 0 | 0 | 0 | 8 |
-| 90d | 2026-09-10 | 0 | 7 | 0 | 0 | 0 | 9 |
-| last180d | 2026-06-12 | 0 | 12 | 0 | 1 | 0 | 14 |
-| 360d | 2025-12-14 | 4 | 31 | 0 | 2 | 0 | 34 |
-| last720d | 2024-12-19 | 4 | 49 | 0 | 2 | 0 | 84 |
+| 30d | 2026-11-10 | 0 | 4 | 0 | 0 | 0 | 6 |
+| last60d | 2026-10-11 | 0 | 7 | 0 | 0 | 0 | 9 |
+| 90d | 2026-09-11 | 0 | 8 | 0 | 0 | 0 | 10 |
+| last180d | 2026-06-13 | 0 | 13 | 0 | 1 | 0 | 15 |
+| 360d | 2025-12-15 | 4 | 32 | 0 | 2 | 0 | 35 |
+| last720d | 2024-12-20 | 4 | 50 | 0 | 2 | 0 | 86 |
 
 ## Release assets
 
@@ -84,6 +84,15 @@ Lowest-scoring checks:
 | [trdsql_v1.2.3_windows_386.zip](https://github.com/noborus/trdsql/releases/download/v1.2.3/trdsql_v1.2.3_windows_386.zip) | 8.0 MiB | `native/win/x64` |
 | [trdsql_v1.2.3_windows_amd64.zip](https://github.com/noborus/trdsql/releases/download/v1.2.3/trdsql_v1.2.3_windows_amd64.zip) | 8.0 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **13** distros on [repology.org](https://repology.org/project/trdsql). **8** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.2.3` | ✅ latest |
+| Nix unstable | `1.2.3` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for trdsql lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `trdsql` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -93,4 +102,4 @@ Install metadata for trdsql lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T10:54:14Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:07:29Z._
