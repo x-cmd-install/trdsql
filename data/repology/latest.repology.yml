@@ -27,11 +27,11 @@
   binname: trdsql
   visiblename: textproc/trdsql
   version: 0.20.0
-  origversion: 0.20.0_28
+  origversion: 0.20.0_29
   status: outdated
   summary: Execute SQL queries on CSV, LTSV, JSON and TBLN
   maintainers:
-    - lcook@freebsd.org
+    - ports@freebsd.org
   categories:
     - textproc
 - repo: homebrew
@@ -90,6 +90,17 @@
   version: 1.1.0
   origversion: null
   status: outdated
+  summary: CLI tool for execute SQL queries on CSV, LTSV, JSON, YAML and TBLN with various output formats
+  maintainers:
+    - xiaoxiangmoe@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: trdsql
+  visiblename: trdsql
+  version: 1.2.3
+  origversion: null
+  status: newest
   summary: CLI tool for execute SQL queries on CSV, LTSV, JSON, YAML and TBLN with various output formats
   maintainers:
     - xiaoxiangmoe@gmail.com
