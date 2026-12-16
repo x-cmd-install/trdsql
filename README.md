@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.2.3` (2026-05-29)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-16
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 2,177 · **Forks**: 87 · **Open issues**: 50 · **Contributors**: 15
+- **Stars**: 2,177 · **Forks**: 87 · **Open issues**: 50 · **Contributors**: 16
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 287 · **Open PRs**: 1 · **Closed issues**: 40 · **Open issues**: 10 · **Commits**: 927
+- **Releases**: 45 · **Merged PRs**: 288 · **Open PRs**: 0 · **Closed issues**: 40 · **Open issues**: 10 · **Commits**: 929
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 4 | 1 | 0 | 0 | 6 |
-| last60d | 2026-10-16 | 0 | 7 | 1 | 0 | 0 | 8 |
-| 90d | 2026-09-16 | 0 | 8 | 1 | 0 | 0 | 10 |
-| last180d | 2026-06-18 | 0 | 13 | 1 | 1 | 0 | 15 |
-| 360d | 2025-12-20 | 4 | 32 | 1 | 2 | 0 | 35 |
-| last720d | 2024-12-25 | 4 | 50 | 1 | 2 | 0 | 86 |
+| 30d | 2026-11-16 | 0 | 5 | 0 | 0 | 0 | 7 |
+| last60d | 2026-10-17 | 0 | 7 | 0 | 0 | 0 | 9 |
+| 90d | 2026-09-17 | 0 | 9 | 0 | 0 | 0 | 11 |
+| last180d | 2026-06-19 | 0 | 14 | 0 | 1 | 0 | 16 |
+| 360d | 2025-12-21 | 4 | 33 | 0 | 2 | 0 | 36 |
+| last720d | 2024-12-26 | 4 | 49 | 0 | 2 | 0 | 88 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for trdsql lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:17:48Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T11:36:40Z._
