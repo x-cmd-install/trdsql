@@ -1,3 +1,25 @@
+- repo: nix_stable_25_05
+  srcname: trdsql
+  visiblename: trdsql
+  version: 1.1.0
+  origversion: null
+  status: outdated
+  summary: CLI tool for execute SQL queries on CSV, LTSV, JSON, YAML and TBLN with various output formats
+  maintainers:
+    - xiaoxiangmoe@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: trdsql
+  visiblename: trdsql
+  version: 1.2.3
+  origversion: null
+  status: newest
+  summary: CLI tool for execute SQL queries on CSV, LTSV, JSON, YAML and TBLN with various output formats
+  maintainers:
+    - xiaoxiangmoe@gmail.com
+  licenses:
+    - MIT
 - repo: aur
   srcname: trdsql
   binname: trdsql
@@ -62,17 +84,6 @@
     - MIT
   categories:
     - textproc
-- repo: nix_stable_25_05
-  srcname: trdsql
-  visiblename: trdsql
-  version: 1.1.0
-  origversion: null
-  status: outdated
-  summary: CLI tool for execute SQL queries on CSV, LTSV, JSON, YAML and TBLN with various output formats
-  maintainers:
-    - xiaoxiangmoe@gmail.com
-  licenses:
-    - MIT
 - repo: nix_stable_25_11
   srcname: trdsql
   visiblename: trdsql
@@ -90,17 +101,6 @@
   version: 1.1.0
   origversion: null
   status: outdated
-  summary: CLI tool for execute SQL queries on CSV, LTSV, JSON, YAML and TBLN with various output formats
-  maintainers:
-    - xiaoxiangmoe@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_26_11
-  srcname: trdsql
-  visiblename: trdsql
-  version: 1.2.3
-  origversion: null
-  status: newest
   summary: CLI tool for execute SQL queries on CSV, LTSV, JSON, YAML and TBLN with various output formats
   maintainers:
     - xiaoxiangmoe@gmail.com
