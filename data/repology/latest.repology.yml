@@ -1,25 +1,10 @@
-- repo: nix_stable_25_05
+- repo: homebrew
   srcname: trdsql
   visiblename: trdsql
-  version: 1.1.0
+  version: HEAD
   origversion: null
-  status: outdated
-  summary: CLI tool for execute SQL queries on CSV, LTSV, JSON, YAML and TBLN with various output formats
-  maintainers:
-    - xiaoxiangmoe@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_26_11
-  srcname: trdsql
-  visiblename: trdsql
-  version: 1.2.3
-  origversion: null
-  status: newest
-  summary: CLI tool for execute SQL queries on CSV, LTSV, JSON, YAML and TBLN with various output formats
-  maintainers:
-    - xiaoxiangmoe@gmail.com
-  licenses:
-    - MIT
+  status: rolling
+  summary: CLI tool that can execute SQL queries on CSV, LTSV, JSON, YAML and TBLN
 - repo: aur
   srcname: trdsql
   binname: trdsql
@@ -63,13 +48,6 @@
   origversion: null
   status: newest
   summary: CLI tool that can execute SQL queries on CSV, LTSV, JSON, YAML and TBLN
-- repo: homebrew
-  srcname: trdsql
-  visiblename: trdsql
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: CLI tool that can execute SQL queries on CSV, LTSV, JSON, YAML and TBLN
 - repo: macports
   srcname: textproc/trdsql
   binname: trdsql
@@ -84,6 +62,17 @@
     - MIT
   categories:
     - textproc
+- repo: nix_stable_25_05
+  srcname: trdsql
+  visiblename: trdsql
+  version: 1.1.0
+  origversion: null
+  status: outdated
+  summary: CLI tool for execute SQL queries on CSV, LTSV, JSON, YAML and TBLN with various output formats
+  maintainers:
+    - xiaoxiangmoe@gmail.com
+  licenses:
+    - MIT
 - repo: nix_stable_25_11
   srcname: trdsql
   visiblename: trdsql
@@ -101,6 +90,17 @@
   version: 1.1.0
   origversion: null
   status: outdated
+  summary: CLI tool for execute SQL queries on CSV, LTSV, JSON, YAML and TBLN with various output formats
+  maintainers:
+    - xiaoxiangmoe@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: trdsql
+  visiblename: trdsql
+  version: 1.2.3
+  origversion: null
+  status: newest
   summary: CLI tool for execute SQL queries on CSV, LTSV, JSON, YAML and TBLN with various output formats
   maintainers:
     - xiaoxiangmoe@gmail.com
