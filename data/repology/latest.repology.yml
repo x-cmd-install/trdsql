@@ -138,3 +138,27 @@
   status: newest
   licenses:
     - MIT
+- repo: vaur
+  srcname: trdsql
+  binname: trdsql
+  visiblename: trdsql
+  version: 1.2.3
+  origversion: 1.2.3-1
+  status: newest
+  summary: CLI tool that can execute SQL queries on CSV, LTSV, JSON and TBLN
+  maintainers:
+    - keysym@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: trdsql-bin
+  binname: trdsql-bin
+  visiblename: trdsql-bin
+  version: 1.2.3
+  origversion: 1.2.3-1
+  status: newest
+  summary: CLI tool that can execute SQL queries on CSV, LTSV, JSON and TBLN. Can output to various formats.
+  maintainers:
+    - keysym@aur
+  licenses:
+    - MIT
