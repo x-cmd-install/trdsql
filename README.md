@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,179 · **Forks**: 101 · **Open issues**: 50 · **Contributors**: 24
+- **Stars**: 2,179 · **Forks**: 102 · **Open issues**: 50 · **Contributors**: 24
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 298 · **Open PRs**: 2 · **Closed issues**: 41 · **Open issues**: 9 · **Commits**: 951
+- **Releases**: 45 · **Merged PRs**: 298 · **Open PRs**: 3 · **Closed issues**: 41 · **Open issues**: 9 · **Commits**: 951
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 15 | 2 | 0 | 0 | 18 |
-| last60d | 2026-10-29 | 0 | 17 | 2 | 0 | 0 | 19 |
-| 90d | 2026-09-29 | 0 | 19 | 2 | 0 | 0 | 22 |
-| last180d | 2026-07-01 | 0 | 24 | 2 | 1 | 0 | 26 |
-| 360d | 2026-01-02 | 4 | 42 | 2 | 2 | 0 | 46 |
-| last720d | 2025-01-07 | 4 | 57 | 2 | 2 | 0 | 102 |
+| 30d | 2026-11-29 | 0 | 15 | 3 | 0 | 0 | 18 |
+| last60d | 2026-10-30 | 0 | 16 | 3 | 0 | 0 | 19 |
+| 90d | 2026-09-30 | 0 | 19 | 3 | 0 | 0 | 22 |
+| last180d | 2026-07-02 | 0 | 24 | 3 | 1 | 0 | 26 |
+| 360d | 2026-01-03 | 4 | 42 | 3 | 2 | 0 | 46 |
+| last720d | 2025-01-08 | 4 | 57 | 3 | 2 | 0 | 102 |
 
 ## Release assets
 
@@ -84,15 +84,6 @@ Lowest-scoring checks:
 | [trdsql_v1.2.3_windows_386.zip](https://github.com/noborus/trdsql/releases/download/v1.2.3/trdsql_v1.2.3_windows_386.zip) | 8.0 MiB | `native/win/x64` |
 | [trdsql_v1.2.3_windows_amd64.zip](https://github.com/noborus/trdsql/releases/download/v1.2.3/trdsql_v1.2.3_windows_amd64.zip) | 8.0 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **15** distros on [repology.org](https://repology.org/project/trdsql). **10** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.2.3` | ✅ latest |
-| Nix unstable | `1.2.3` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for trdsql lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `trdsql` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -102,4 +93,4 @@ Install metadata for trdsql lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T05:49:55Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T06:49:18Z._
